@@ -14,13 +14,11 @@ lang: "en-US"
 locale: "en_US"
 
 # Deployment URLs
-# For project pages (https://hamidsheibani.github.io/Personalwebsite):
+# Root GitHub Pages user site (https://hamidsheibani.github.io):
 url: "https://hamidsheibani.github.io"
-baseurl: "/Personalwebsite"
-# TIP: If you rename this repository to "HamidSheibani.github.io" or connect a
-# custom domain, change baseurl to "" (empty string).
+baseurl: ""
 
-repository: "HamidSheibani/Personalwebsite"
+repository: "HamidSheibani/HamidSheibani.github.io"
 
 # Author Metadata (used by jekyll-seo-tag, OpenGraph, and sidebar fallbacks)
 author:

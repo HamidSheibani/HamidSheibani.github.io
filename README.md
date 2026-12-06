@@ -8,7 +8,7 @@ A clean, responsive, Jekyll-based academic and professional portfolio structured
 - **Data-Driven Architecture:** Edit YAML files under `_data/` to update profile info, navigation, social links, news, experience, publications, and CV without touching HTML templates.
 - **Academic & Technical Rich Text:** Syntax-highlighted code blocks (Rouge), responsive tables, expandable publication abstracts & copyable BibTeX citations, and LaTeX math rendering via KaTeX.
 - **Accessible Light & Dark Mode:** Persistent theme toggle respecting `prefers-color-scheme` with WCAG AA contrast and zero flash of unstyled content (FOUC).
-- **GitHub Pages Ready:** Automated `.github/workflows/deploy.yml` workflow that dynamically sets `--baseurl` for either project sites (`https://hamidsheibani.github.io/Personalwebsite`) or root user domains (`https://hamidsheibani.github.io`).
+- **GitHub Pages Ready:** Automated `.github/workflows/deploy.yml` workflow deploying directly to `https://hamidsheibani.github.io/`.
 
 ## Quick Personalization Guide
 
@@ -16,7 +16,7 @@ Edit these files first to insert your own information:
 
 1. **`_data/profile.yml`** — Name, headline, affiliation, location, email, short bio, focus areas, and CV PDF path.
 2. **`_data/socials.yml`** — Your Email, GitHub, LinkedIn, Google Scholar ID, and ORCID URLs.
-3. **`_config.yml`** — Site title, SEO description, `url`, and `baseurl` (set `baseurl: ""` if you rename the repo to `HamidSheibani.github.io` or attach a custom domain).
+3. **`_config.yml`** — Site title, SEO description, `url`, and `baseurl` (currently configured for `https://hamidsheibani.github.io`).
 4. **`_pages/about.md`** — Your homepage biography paragraphs.
 5. **`_data/news.yml`** — Recent milestones shown on the homepage.
 6. **`_data/experience.yml`** — Chronological work/research timeline (reused on both `/experience/` and `/cv/`).
