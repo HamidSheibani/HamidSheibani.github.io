@@ -1,0 +1,19 @@
+{% assign profile = site.data.profile %}
+<footer class="site-footer" role="contentinfo">
+  <div class="footer-inner">
+    <p class="footer-copy">
+      &copy; {{ site.time | date: "%Y" }} {{ profile.name | default: site.title }}.
+      Built with <a href="https://jekyllrb.com/" target="_blank" rel="noopener noreferrer">Jekyll</a>
+      and hosted on <a href="https://pages.github.com/" target="_blank" rel="noopener noreferrer">GitHub Pages</a>.
+    </p>
+    <p class="footer-links">
+      <a href="{{ '/updates/' | relative_url }}">Updates</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+      <span aria-hidden="true">&middot;</span>
+      <a href="{{ '/sitemap.xml' | relative_url }}">Sitemap</a>
+      <span aria-hidden="true">&middot;</span>
+      <span class="footer-updated">Updated {{ site.time | date: "%b %Y" }}</span>
+    </p>
+  </div>
+</footer>

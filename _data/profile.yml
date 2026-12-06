@@ -1,0 +1,25 @@
+# ==============================================================================
+# Author Profile — Displayed in the persistent sidebar & homepage hero
+# Edit this file first to personalize your identity, bio, and CV link.
+# ==============================================================================
+
+name: "Hamid Sheibani"
+headline: "Embedded Systems Engineer & Researcher"
+affiliation: "RadarGPS"
+location: "Tehran, Iran"
+email: "your.email@example.com"          # Replace with your real email address
+avatar: "/assets/images/avatar.jpg"      # Replace file with your portrait photo
+avatar_alt: "Portrait of Hamid Sheibani"
+cv_pdf: "/assets/docs/resume.pdf"        # Replace file with your full PDF CV
+
+# Concise 1–2 line summary shown directly under your name in the sidebar
+short_bio: >-
+  Embedded systems engineer specializing in STM32 firmware, real-time C/C++,
+  GNSS/IMU navigation, and multi-layer PCB design.
+
+# Research / technical focus keywords (displayed on homepage & sidebar)
+interests:
+  - "Embedded Firmware (STM32 / RTOS)"
+  - "GNSS & IMU Sensor Fusion"
+  - "High-Speed & Low-Power PCB Design"
+  - "Real-Time Signal Processing"

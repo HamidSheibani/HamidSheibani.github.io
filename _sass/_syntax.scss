@@ -1,0 +1,44 @@
+// =============================================================================
+// Rouge Syntax Highlighting — Light & Dark High-Contrast Palettes
+// =============================================================================
+
+.highlight {
+  margin: 1.35rem 0;
+  border-radius: var(--radius-md);
+
+  pre {
+    margin: 0;
+  }
+}
+
+// Light Mode Tokens (GitHub-inspired, WCAG AA compliant)
+.highlight {
+  .c, .c1, .cm, .cs, .cp { color: #5c6a79; font-style: italic; }
+  .k, .kd, .kn, .kp, .kr { color: #b52b45; font-weight: 500; }
+  .kt { color: #0b5c7a; font-weight: 500; }
+  .o, .ow { color: #1f2937; }
+  .p { color: #4b5563; }
+  .s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sx { color: #0a5c36; }
+  .m, .mf, .mh, .mi, .mo, .il { color: #0b5394; }
+  .na, .nb, .nc, .nf, .fm, .nn, .nd { color: #0f4c81; font-weight: 500; }
+  .no, .nv, .vi, .vg, .vc, .bp { color: #8a4b08; }
+  .err { color: #b91c1c; background: rgba(185, 28, 28, 0.08); }
+  .gd { color: #991b1b; background: rgba(185, 28, 28, 0.08); }
+  .gi { color: #166534; background: rgba(22, 101, 52, 0.08); }
+}
+
+// Dark Mode Tokens (Calm high-contrast palette — no neon purple)
+[data-theme="dark"] .highlight {
+  .c, .c1, .cm, .cs, .cp { color: #7f91a8; font-style: italic; }
+  .k, .kd, .kn, .kp, .kr { color: #f28b82; font-weight: 500; }
+  .kt { color: #67c5d8; font-weight: 500; }
+  .o, .ow { color: #dce4ee; }
+  .p { color: #94a3b8; }
+  .s, .s1, .s2, .sb, .sc, .sd, .se, .sh, .si, .sx { color: #7fd6a6; }
+  .m, .mf, .mh, .mi, .mo, .il { color: #79b8ff; }
+  .na, .nb, .nc, .nf, .fm, .nn, .nd { color: #7cc4fa; font-weight: 500; }
+  .no, .nv, .vi, .vg, .vc, .bp { color: #f0c27b; }
+  .err { color: #fca5a5; background: rgba(248, 113, 113, 0.14); }
+  .gd { color: #fca5a5; background: rgba(248, 113, 113, 0.14); }
+  .gi { color: #86efac; background: rgba(74, 222, 128, 0.14); }
+}

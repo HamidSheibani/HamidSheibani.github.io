@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+  {% include head.html %}
+</head>
+<body class="layout-{{ page.layout | default: 'default' }}{% if page.author_profile == false %} no-sidebar{% endif %}">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  {% include header.html %}
+
+  <div class="page-shell">
+    {% if page.author_profile != false %}
+      {% include sidebar.html %}
+    {% endif %}
+
+    <main id="main-content" class="main-content" role="main">
+      {{ content }}
+    </main>
+  </div>
+
+  {% include footer.html %}
+
+  <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>

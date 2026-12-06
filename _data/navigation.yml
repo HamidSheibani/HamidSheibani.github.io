@@ -1,0 +1,16 @@
+# ==============================================================================
+# Top Navigation Links
+# All internal URLs are automatically prefixed with site.baseurl via relative_url.
+# ==============================================================================
+
+main:
+  - title: "About"
+    url: "/"
+  - title: "Experience"
+    url: "/experience/"
+  - title: "Projects"
+    url: "/projects/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "CV"
+    url: "/cv/"

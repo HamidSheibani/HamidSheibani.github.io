@@ -1,0 +1,65 @@
+# ==============================================================================
+# Professional & Research Experience
+# Used on both the Experience Timeline page (/experience/) and CV page (/cv/).
+# Replace the sample entries below with your verified career history.
+# ==============================================================================
+
+- role: "Senior Embedded Systems Engineer"
+  organization: "RadarGPS"
+  url: "https://github.com/HamidSheibani"
+  location: "Tehran, Iran"
+  period: "2022 – Present"
+  type: "Industry"
+  summary: >-
+    Leading firmware architecture and custom hardware bring-up for real-time
+    GNSS tracking, telemetry, and vehicular navigation systems.
+  highlights:
+    - "Architected deterministic FreeRTOS firmware on STM32H7/F4 MCUs with zero-copy DMA pipelines for multi-sensor acquisition."
+    - "Designed 4-layer mixed-signal PCBs in Altium Designer integrating GNSS receivers, cellular modems, CAN-FD transceivers, and switching power stages."
+    - "Reduced deep-sleep quiescent current by 62% through power-domain gating, clock-tree tuning, and duty-cycled telemetry bursts."
+    - "Built automated Hardware-in-the-Loop (HIL) regression scripts in Python to validate OTA updates and fault-recovery paths."
+  technologies:
+    - "STM32"
+    - "C / C++"
+    - "FreeRTOS"
+    - "Altium Designer"
+    - "CAN-FD"
+    - "GNSS/IMU"
+
+- role: "Embedded Firmware & Hardware Researcher"
+  organization: "Applied Embedded Systems Research Lab (Sample Entry)"
+  location: "Tehran, Iran"
+  period: "2020 – 2022"
+  type: "Research"
+  summary: >-
+    Developed real-time estimation algorithms and low-power acquisition hardware
+    for autonomous navigation and industrial sensing experiments.
+  highlights:
+    - "Implemented an Error-State Extended Kalman Filter (ES-EKF) in fixed/single-precision C running at 200 Hz on an ARM Cortex-M4F."
+    - "Characterized IMU Allan variance noise parameters and temperature drift across thermal chamber test cycles."
+    - "Collaborated with graduate researchers to author technical documentation, reproducible datasets, and validation benchmarks."
+  technologies:
+    - "ARM Cortex-M"
+    - "Sensor Fusion"
+    - "MATLAB / Python"
+    - "SPI / I2C / UART"
+    - "Oscilloscope / Logic Analyzer"
+
+- role: "Embedded Systems Developer"
+  organization: "Hardware Engineering Group (Sample Entry)"
+  location: "Iran"
+  period: "2018 – 2020"
+  type: "Industry"
+  summary: >-
+    Designed bare-metal device drivers, communication protocol stacks, and
+    production test jigs for industrial monitoring controllers.
+  highlights:
+    - "Wrote modular hardware abstraction layers (HAL/LL) in ANSI C for STM32 and AVR microcontrollers with strict MISRA-inspired static checks."
+    - "Implemented reliable RS-485/Modbus RTU framing and CRC-protected bootloader utilities for field servicing."
+    - "Supported schematic capture, BOM optimization, and DFM/DFA reviews for small-batch SMT manufacturing runs."
+  technologies:
+    - "Embedded C"
+    - "Modbus / RS-485"
+    - "Bootloaders"
+    - "PCB Layout"
+    - "Git / CI"

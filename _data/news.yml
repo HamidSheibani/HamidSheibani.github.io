@@ -1,0 +1,23 @@
+# ==============================================================================
+# News & Recent Updates — Displayed dynamically on the Homepage
+# Keep entries concise and ordered newest-first. Inline Markdown is supported.
+# ==============================================================================
+
+- date: "2026-03"
+  content: >-
+    Launched my new academic and engineering portfolio website hosted on GitHub Pages.
+
+- date: "2025-11"
+  content: >-
+    Released open-source **STM32 DMA Ring Buffer & Sensor Fusion** engineering notes
+    and reference benchmarks in the [Projects](projects/) section.
+
+- date: "2025-06"
+  content: >-
+    Completed hardware validation and EMC pre-compliance testing for our next-generation
+    4-layer GNSS/cellular telemetry module.
+
+- date: "2025-01"
+  content: >-
+    Published a technical preprint on tightly coupled low-cost GNSS/IMU filtering for
+    resource-constrained ARM Cortex-M microcontrollers.

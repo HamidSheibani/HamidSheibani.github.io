@@ -1,0 +1,35 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >> endobj
+4 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> endobj
+6 0 obj << /Length 1153 >> stream
+0.12 0.23 0.37 rg
+72 686 468 1.2 re f
+0 0 0 rg
+BT /F2 20 Tf 1 0 0 1 72 740 Tm (Hamid Sheibani) Tj ET
+BT /F1 11 Tf 1 0 0 1 72 718 Tm (Embedded Systems Engineer & Researcher) Tj ET
+BT /F1 10 Tf 1 0 0 1 72 700 Tm (GitHub: github.com/HamidSheibani  |  LinkedIn: linkedin.com/in/hamidsheibani) Tj ET
+BT /F2 12 Tf 1 0 0 1 72 660 Tm (TEMPLATE CURRICULUM VITAE \(PLACEHOLDER PDF\)) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 638 Tm (Replace this file at assets/docs/resume.pdf with your full, up-to-date PDF resume.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 72 622 Tm (The 'Download Full PDF' buttons on the Homepage and CV page automatically link here.) Tj ET
+BT /F2 12 Tf 1 0 0 1 72 582 Tm (Quick Checklist Before Publishing) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 84 560 Tm (1. Export your latest CV/Resume as PDF \(recommended filename: resume.pdf\).) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 84 542 Tm (2. Overwrite assets/docs/resume.pdf in your GitHub repository.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 84 524 Tm (3. Update _data/cv.yml, _data/experience.yml, and _data/publications.yml.) Tj ET
+BT /F1 10.5 Tf 1 0 0 1 84 506 Tm (4. Push to the main branch to trigger automatic GitHub Pages deployment.) Tj ET
+endstream endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer << /Size 7 /Root 1 0 R >>
+startxref
+1601
+%%EOF

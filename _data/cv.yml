@@ -1,0 +1,72 @@
+# ==============================================================================
+# Curriculum Vitae Structured Data (/cv/)
+# Experience and Publications are pulled automatically from _data/experience.yml
+# and _data/publications.yml so you only maintain them in one place.
+# ==============================================================================
+
+education:
+  - degree: "M.Sc. in Electrical / Computer Engineering (Template Entry)"
+    institution: "Your University Name"
+    location: "City, Country"
+    period: "2018 – 2020"
+    details:
+      - "Thesis: Real-Time Sensor Fusion and Embedded Signal Processing on Low-Power Microcontrollers."
+      - "Coursework: Embedded Systems, Digital Signal Processing, Control Theory, Real-Time Operating Systems."
+
+  - degree: "B.Sc. in Electrical Engineering (Template Entry)"
+    institution: "Your University Name"
+    location: "City, Country"
+    period: "2014 – 2018"
+    details:
+      - "Focus: Electronics, Microprocessors, Embedded Hardware Design, and Communication Systems."
+
+skills:
+  - category: "Firmware & Languages"
+    items:
+      - "C (ANSI / C11)"
+      - "Modern C++"
+      - "Python"
+      - "ARM Assembly"
+      - "Shell / Bash"
+      - "MATLAB / Simulink"
+
+  - category: "Embedded Platforms & RTOS"
+    items:
+      - "STM32 (F4 / G4 / H7 / L4)"
+      - "ARM Cortex-M"
+      - "FreeRTOS"
+      - "ESP32 / nRF52"
+      - "DMA & Low-Power Modes"
+      - "Custom Bootloaders & OTA"
+
+  - category: "Hardware & PCB Design"
+    items:
+      - "Altium Designer"
+      - "Multi-Layer Mixed-Signal PCB"
+      - "Schematic Capture"
+      - "Power Integrity & EMC"
+      - "Oscilloscopes & Logic Analyzers"
+      - "SWD / JTAG Debugging"
+
+  - category: "Protocols & Tooling"
+    items:
+      - "CAN / CAN-FD"
+      - "SPI / I2C / UART / RS-485"
+      - "GNSS (NMEA / UBX)"
+      - "MQTT / Cellular (LTE-M / NB-IoT)"
+      - "Git / CMake / GCC"
+      - "HIL Testing & CI"
+
+certifications:
+  - title: "ARM Cortex-M & Real-Time Firmware Architecture (Sample Entry)"
+    issuer: "Professional Training / Certification Body"
+    year: "2024"
+  - title: "High-Speed & Mixed-Signal PCB Design with Altium Designer (Sample Entry)"
+    issuer: "FEDEVEL / Altium Education"
+    year: "2023"
+
+languages:
+  - name: "Persian (Farsi)"
+    proficiency: "Native"
+  - name: "English"
+    proficiency: "Professional Working Proficiency"

@@ -1,0 +1,78 @@
+{% assign profile = site.data.profile %}
+{% assign author_name = profile.name | default: site.author.name | default: site.title %}
+{% assign author_headline = profile.headline | default: site.author.headline %}
+{% assign author_affiliation = profile.affiliation | default: site.author.affiliation %}
+{% assign author_location = profile.location | default: site.author.location %}
+{% assign author_avatar = profile.avatar | default: site.author.avatar %}
+{% assign author_bio = profile.short_bio | default: site.author.bio %}
+
+<aside class="author-sidebar" aria-label="Author profile">
+  <div class="sidebar-card">
+    <div class="sidebar-identity">
+      {% if author_avatar %}
+      <div class="sidebar-avatar-wrap">
+        <img class="sidebar-avatar"
+             src="{{ author_avatar | relative_url }}"
+             alt="{{ profile.avatar_alt | default: author_name }}"
+             width="168"
+             height="168"
+             loading="eager">
+      </div>
+      {% endif %}
+
+      <div class="sidebar-heading">
+        <p class="sidebar-name">{{ author_name }}</p>
+        {% if author_headline %}
+        <p class="sidebar-headline">{{ author_headline }}</p>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if author_bio %}
+    <p class="sidebar-bio">{{ author_bio }}</p>
+    {% endif %}
+
+    <div class="sidebar-meta">
+      {% if author_affiliation %}
+      <div class="sidebar-meta-item">
+        {% include social-icon.html name="building" %}
+        <span>{{ author_affiliation }}</span>
+      </div>
+      {% endif %}
+      {% if author_location %}
+      <div class="sidebar-meta-item">
+        {% include social-icon.html name="location" %}
+        <span>{{ author_location }}</span>
+      </div>
+      {% endif %}
+    </div>
+
+    {% if site.data.socials %}
+    <div class="sidebar-links-wrapper">
+      <button id="sidebar-links-toggle"
+              class="sidebar-links-toggle"
+              type="button"
+              aria-expanded="false"
+              aria-controls="sidebar-social-list">
+        <span>Links &amp; Profiles</span>
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+
+      <ul id="sidebar-social-list" class="sidebar-social-list">
+        {% for item in site.data.socials %}
+        <li>
+          <a class="sidebar-social-link"
+             href="{{ item.url }}"
+             {% unless item.url contains 'mailto:' %}target="_blank" rel="noopener noreferrer"{% endunless %}>
+            {% include social-icon.html name=item.icon %}
+            <span>{{ item.label | default: item.name }}</span>
+          </a>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endif %}
+  </div>
+</aside>

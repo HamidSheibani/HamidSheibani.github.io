@@ -1,0 +1,50 @@
+{% assign project = include.project %}
+<article class="project-card">
+  {% if project.image %}
+  <a class="project-card-media" href="{{ project.url | relative_url }}" aria-label="Read more about {{ project.title }}">
+    <img src="{{ project.image | relative_url }}"
+         alt="{{ project.image_alt | default: project.title }}"
+         loading="lazy">
+  </a>
+  {% endif %}
+
+  <div class="project-card-body">
+    <div class="project-card-meta">
+      {% if project.category %}
+      <span class="project-category">{{ project.category }}</span>
+      {% endif %}
+      {% if project.date %}
+      <time datetime="{{ project.date | date_to_xmlschema }}">{{ project.date | date: "%b %Y" }}</time>
+      {% endif %}
+    </div>
+
+    <h3 class="project-card-title">
+      <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+    </h3>
+
+    {% if project.summary %}
+    <p class="project-card-summary">{{ project.summary }}</p>
+    {% endif %}
+
+    {% if project.tags %}
+    <ul class="tag-list" aria-label="Technologies used">
+      {% for tag in project.tags limit:5 %}
+      <li class="tag">{{ tag }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
+    <div class="project-card-actions">
+      <a class="card-action-primary" href="{{ project.url | relative_url }}">Case study &rarr;</a>
+      {% if project.repo_url %}
+      <a class="card-action-link" href="{{ project.repo_url }}" target="_blank" rel="noopener noreferrer">Code</a>
+      {% endif %}
+      {% if project.demo_url %}
+      <a class="card-action-link" href="{{ project.demo_url }}" target="_blank" rel="noopener noreferrer">Demo</a>
+      {% endif %}
+      {% if project.paper_url %}
+      <a class="card-action-link" href="{{ project.paper_url }}" target="_blank" rel="noopener noreferrer">Paper</a>
+      {% endif %}
+    </div>
+  </div>
+</article>

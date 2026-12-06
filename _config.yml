@@ -1,0 +1,129 @@
+# ==============================================================================
+# Site Configuration — Academic & Professional Portfolio
+# Compatible with both GitHub Actions Jekyll builds and native GitHub Pages.
+# ==============================================================================
+
+# Site Identity & SEO Metadata
+title: "Hamid Sheibani"
+tagline: "Embedded Systems Engineer & Researcher"
+description: >-
+  Academic and engineering portfolio of Hamid Sheibani — Embedded Systems
+  Developer focused on STM32 firmware, GNSS/IMU navigation, real-time C/C++,
+  and custom multi-layer PCB hardware design.
+lang: "en-US"
+locale: "en_US"
+
+# Deployment URLs
+# For project pages (https://hamidsheibani.github.io/Personalwebsite):
+url: "https://hamidsheibani.github.io"
+baseurl: "/Personalwebsite"
+# TIP: If you rename this repository to "HamidSheibani.github.io" or connect a
+# custom domain, change baseurl to "" (empty string).
+
+repository: "HamidSheibani/Personalwebsite"
+
+# Author Metadata (used by jekyll-seo-tag, OpenGraph, and sidebar fallbacks)
+author:
+  name: "Hamid Sheibani"
+  headline: "Embedded Systems Engineer & Researcher"
+  affiliation: "RadarGPS"
+  location: "Iran"
+  email: "your.email@example.com"
+  avatar: "/assets/images/avatar.jpg"
+  bio: "Embedded systems developer working on STM32 firmware, real-time C/C++, GNSS/IMU sensor fusion, and Altium PCB design."
+
+# Social & OpenGraph Metadata (used by jekyll-seo-tag)
+social:
+  name: "Hamid Sheibani"
+  links:
+    - "https://github.com/HamidSheibani"
+    - "https://www.linkedin.com/in/hamidsheibani"
+
+# Optional social preview image for OpenGraph / Twitter cards
+# logo: "/assets/images/avatar.jpg"
+
+# Feature Flags
+math: true                # Enables KaTeX LaTeX math rendering site-wide (or toggle per page)
+dark_mode: true           # Enables persistent light/dark theme toggle
+show_reading_time: true   # Shows estimated reading time on posts & case studies
+
+# Build & Markdown Settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..3
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    block:
+      line_numbers: false
+
+highlighter: rouge
+
+sass:
+  sass_dir: _sass
+  style: compressed
+  quiet_deps: true
+  silence_deprecations:
+    - import
+
+# Plugins (all whitelisted for native GitHub Pages & GitHub Actions)
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+
+# Directory Inclusion & Collections
+include:
+  - _pages
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+# Permalink style for optional _posts/ updates
+permalink: /updates/:year/:month/:title/
+
+# Front Matter Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+      author_profile: true
+  - scope:
+      path: "_pages"
+    values:
+      layout: "page"
+      author_profile: true
+  - scope:
+      path: ""
+      type: "projects"
+    values:
+      layout: "project"
+      author_profile: true
+      math: true
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author_profile: true
+      math: true
+
+# Exclude non-site files from build output
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - node_modules
+  - vendor/
+  - .sass-cache/
+  - .jekyll-cache/
+  - .github/

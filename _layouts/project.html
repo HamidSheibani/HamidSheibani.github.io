@@ -1,0 +1,78 @@
+---
+layout: default
+---
+<article class="project-detail">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/projects/' | relative_url }}">&larr; Back to Projects</a>
+  </nav>
+
+  <header class="project-header">
+    <div class="project-meta-row">
+      {% if page.category %}
+      <span class="project-category">{{ page.category }}</span>
+      {% endif %}
+      {% if page.date %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %Y" }}</time>
+      {% endif %}
+      {% if page.role %}
+      <span class="meta-sep" aria-hidden="true">&middot;</span>
+      <span>{{ page.role }}</span>
+      {% endif %}
+    </div>
+
+    <h1 class="page-title">{{ page.title }}</h1>
+
+    {% if page.summary %}
+    <p class="page-subtitle">{{ page.summary }}</p>
+    {% endif %}
+
+    {% if page.tags %}
+    <ul class="tag-list" aria-label="Technologies">
+      {% for tag in page.tags %}
+      <li class="tag">{{ tag }}</li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+
+    {% if page.repo_url or page.demo_url or page.paper_url %}
+    <div class="action-bar">
+      {% if page.repo_url %}
+      <a class="btn btn-primary" href="{{ page.repo_url }}" target="_blank" rel="noopener noreferrer">
+        {% include social-icon.html name="github" %}
+        <span>Source Code</span>
+      </a>
+      {% endif %}
+      {% if page.demo_url %}
+      <a class="btn btn-secondary" href="{{ page.demo_url }}" target="_blank" rel="noopener noreferrer">
+        {% include social-icon.html name="external" %}
+        <span>Live Demo</span>
+      </a>
+      {% endif %}
+      {% if page.paper_url %}
+      <a class="btn btn-secondary" href="{{ page.paper_url }}" target="_blank" rel="noopener noreferrer">
+        {% include social-icon.html name="external" %}
+        <span>Technical Report</span>
+      </a>
+      {% endif %}
+    </div>
+    {% endif %}
+  </header>
+
+  {% if page.image %}
+  <figure class="project-hero-figure">
+    <img src="{{ page.image | relative_url }}"
+         alt="{{ page.image_alt | default: page.title }}">
+    {% if page.image_caption %}
+    <figcaption>{{ page.image_caption }}</figcaption>
+    {% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="prose">
+    {{ content }}
+  </div>
+
+  <footer class="article-footer">
+    <a class="btn btn-secondary" href="{{ '/projects/' | relative_url }}">&larr; All Projects</a>
+  </footer>
+</article>
