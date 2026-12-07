@@ -1,28 +1,22 @@
 ---
 layout: page
 title: "Curriculum Vitae"
-subtitle: "Education, engineering experience, technical expertise, and downloadable ATS-optimized resumes."
+subtitle: "Education, engineering experience, technical expertise, and downloadable resume."
 permalink: /cv/
-description: "Curriculum Vitae and ATS-ready Resumes of Hamid Sheibani."
+description: "Curriculum Vitae and Resume of Hamid Sheibani."
 ---
 {% assign profile = site.data.profile %}
 {% assign cv = site.data.cv %}
 
 <div class="cv-banner">
   <div class="cv-banner-text">
-    <p class="cv-banner-title">Downloadable ATS-Ready Resumes (PDF)</p>
-    <p class="cv-banner-sub">Choose the full-stack Master resume or a role-tailored Firmware / Hardware variant.</p>
+    <p class="cv-banner-title">Full PDF Resume</p>
+    <p class="cv-banner-sub">Download a formatted, print-ready copy of my curriculum vitae.</p>
   </div>
   <div class="cv-banner-actions">
-    <a class="btn btn-primary" href="{{ profile.cv_pdf | default: '/assets/docs/resume.pdf' | relative_url }}" download="Hamid_Sheibani_Master_Embedded_Systems_Engineer.pdf">
+    <a class="btn btn-primary" href="{{ profile.cv_pdf | default: '/assets/docs/resume.pdf' | relative_url }}" download="Hamid_Sheibani_Resume.pdf">
       {% include social-icon.html name="download" %}
-      <span>Master Resume (PDF)</span>
-    </a>
-    <a class="btn btn-secondary" href="{{ profile.cv_firmware_pdf | default: '/assets/docs/resume-firmware.pdf' | relative_url }}" download="Hamid_Sheibani_Embedded_Firmware_Engineer.pdf">
-      <span>Firmware Variant</span>
-    </a>
-    <a class="btn btn-secondary" href="{{ profile.cv_hardware_pdf | default: '/assets/docs/resume-hardware.pdf' | relative_url }}" download="Hamid_Sheibani_Hardware_PCB_Design_Engineer.pdf">
-      <span>Hardware Variant</span>
+      <span>Download Resume (PDF)</span>
     </a>
     <button class="btn btn-secondary no-print" type="button" onclick="window.print()">
       Print View

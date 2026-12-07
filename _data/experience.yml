@@ -7,16 +7,19 @@
   organization: "Radar (RadarGPS)"
   url: "https://radargps.org/"
   location: "Mashhad, Iran"
-  period: "Feb 2023 – Present"
+  period: "Jul 2020 – Present"
   type: "Full-Time"
   summary: >-
-    Leading embedded firmware architecture, low-power optimization, and custom
-    multi-layer PCB hardware development for automotive telemetry and IoT tracking
-    products deployed in the field.
+    Leading embedded firmware architecture, custom multi-layer PCB hardware design,
+    and R&D engineering for commercial automotive telemetry, IoT tracking, RFID, and
+    RF products from concept through production.
   highlights:
+    - "Established the company's Research & Development (R&D) department from the ground up and led a team of 4 engineers, standardizing Git/CMake firmware workflows, Altium Designer PCB reviews, and oscilloscope/logic analyzer verification."
     - "Architected and delivered production STM32/FreeRTOS automotive GPS trackers and IoT gateways (500+ units deployed), integrating CAN bus telemetry, power optimization, and a custom STM32F1 FOTA bootloader for remote fleet updates."
     - "Engineered a slim, compact IoT pet tracker combining high-density PCB design, GNSS/wireless duty cycling, and MCU deep-sleep optimization to double battery runtime from 15 days to 30 days."
     - "Designed a Nordic nRF52840 BLE smart tag (nRF Connect SDK / Zephyr RTOS) and architected an ESP-IDF ESP32 mesh network for resilient multi-node IoT communication, validated with VNA and EMC/EMI testing."
+    - "Designed an RFID-based animal scanner and an automotive RFID anti-theft/access control system featuring keypad authentication, RS485, USB, step-down SMPS regulation, DS1307 RTC, and SPI Flash storage."
+    - "Designed and VNA-characterized a two-stage 20W X-Band RF power amplifier (driver transistor + power MOSFET) incorporating active over-current and over-temperature protective shutdown circuitry."
   technologies:
     - "STM32"
     - "FreeRTOS"
@@ -26,6 +29,8 @@
     - "ESP-IDF / Mesh"
     - "FOTA Bootloader"
     - "Altium Designer"
+    - "RFID & 20W RF PA"
+    - "EMC/EMI & VNA"
 
 - role: "Senior Embedded Systems Engineer"
   organization: "Mare Custos"
@@ -70,27 +75,6 @@
     - "nRF52840"
     - "u-blox SAM-M10Q"
     - "Analog Conditioning"
-
-- role: "Embedded Systems Developer"
-  organization: "Radar (RadarGPS)"
-  url: "https://radargps.org/"
-  location: "Mashhad, Iran"
-  period: "Jul 2020 – Feb 2023"
-  type: "Full-Time"
-  summary: >-
-    Founded and led the company's R&D department, delivering commercial RFID
-    identification hardware, access control systems, and high-power RF circuits.
-  highlights:
-    - "Established the company's Research & Development (R&D) department from the ground up and led a team of 4 engineers, standardizing Git/CMake firmware workflows, Altium Designer PCB reviews, and oscilloscope/logic analyzer verification."
-    - "Designed an RFID-based animal scanner and an automotive RFID anti-theft and access control unit featuring keypad authentication, RS485, USB, step-down SMPS regulation, DS1307 RTC, and SPI Flash storage."
-    - "Designed and VNA-characterized a two-stage 20W X-Band RF power amplifier (driver transistor + power MOSFET) incorporating active over-current and over-temperature protective shutdown circuitry."
-  technologies:
-    - "R&D Team Lead (4 Engineers)"
-    - "RFID"
-    - "20W X-Band RF PA"
-    - "VNA / Oscilloscope"
-    - "RS485 / USB"
-    - "Git / CMake"
 
 - role: "Embedded Systems Developer"
   organization: "Freelance / Self-Employed"

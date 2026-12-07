@@ -5,13 +5,11 @@
 name: "Hamid Sheibani"
 headline: "Senior Embedded Systems & Hardware Engineer"
 affiliation: "Radar (RadarGPS)"
-location: "Mashhad, Iran · Open to Relocation & Remote"
+location: "Mashhad, Iran · Remote Worldwide"
 email: "hamidsheibani.official@gmail.com"
 avatar: "/assets/images/avatar.jpg"
 avatar_alt: "Portrait of Hamid Sheibani"
 cv_pdf: "/assets/docs/resume.pdf"
-cv_firmware_pdf: "/assets/docs/resume-firmware.pdf"
-cv_hardware_pdf: "/assets/docs/resume-hardware.pdf"
 
 # Concise summary shown directly under your name in the sidebar
 short_bio: >-

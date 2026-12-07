@@ -3,7 +3,7 @@ layout: page
 title: "About"
 permalink: /
 hide_header: true
-description: "Engineering portfolio of Hamid Sheibani — Senior Embedded Systems & Hardware Engineer."
+description: "Personal engineering portfolio of Hamid Sheibani — Senior Embedded Systems & Hardware Engineer."
 ---
 {% assign profile = site.data.profile %}
 
@@ -12,7 +12,7 @@ description: "Engineering portfolio of Hamid Sheibani — Senior Embedded System
 
   <p class="lead-paragraph">
     I am a <strong>Senior Embedded Systems &amp; Hardware Engineer</strong> with
-    <strong>7+ years of experience</strong> owning connected IoT and industrial products
+    <strong>7+ years of experience</strong> delivering connected IoT and industrial products
     end-to-end—from <strong>up to 6-layer high-density PCB design</strong> in Altium Designer
     and KiCad through real-time firmware in <strong>Embedded C/C++</strong>,
     <strong>FreeRTOS</strong>, and <strong>Zephyr RTOS</strong>.
@@ -27,13 +27,11 @@ description: "Engineering portfolio of Hamid Sheibani — Senior Embedded System
   </p>
 
   <p>
-    Alongside my full-time leadership role, I have delivered hardware and embedded systems
-    remotely for international engineering teams—including a robotic smart BMS, LTC4020
-    buck-boost charger, power distribution board, and LAN9500AI Ethernet-to-USB PCB for
-    <strong>Mare Custos (France)</strong>, and five compact edge-IoT, BLE 5.0, security,
-    and flight-controller PCBs for <strong>Seeed Studio (China)</strong>. I am open to
-    <strong>international relocation (Europe)</strong> and <strong>remote</strong> senior
-    embedded or hardware roles.
+    I also partner remotely with international engineering teams and clients—delivering a
+    robotic smart BMS, LTC4020 buck-boost charger, power distribution board, and LAN9500AI
+    Ethernet-to-USB PCB for <strong>Mare Custos (France)</strong>, as well as five compact
+    edge-IoT, BLE 5.0, security, and flight-controller PCBs for <strong>Seeed Studio
+    (China)</strong>.
   </p>
 
   {% if profile.interests %}
@@ -57,24 +55,6 @@ description: "Engineering portfolio of Hamid Sheibani — Senior Embedded System
       <span>Contact via Email</span>
     </a>
   </div>
-</section>
-
-<section class="home-section" aria-labelledby="news-heading">
-  <div class="section-header-row">
-    <h2 id="news-heading" class="section-title">News &amp; Recent Updates</h2>
-    <a class="section-more-link" href="{{ '/updates/' | relative_url }}">All notes &rarr;</a>
-  </div>
-
-  {% if site.data.news and site.data.news.size > 0 %}
-  <ol class="news-list">
-    {% for item in site.data.news limit:6 %}
-    <li class="news-item">
-      <time class="news-date">{{ item.date }}</time>
-      <div class="news-body">{{ item.content | markdownify }}</div>
-    </li>
-    {% endfor %}
-  </ol>
-  {% endif %}
 </section>
 
 {% assign featured_projects = site.projects | where: "featured", true | sort: "date" | reverse %}
