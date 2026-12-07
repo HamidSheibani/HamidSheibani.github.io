@@ -3,7 +3,7 @@ layout: page
 title: "About"
 permalink: /
 hide_header: true
-description: "Academic and engineering portfolio of Hamid Sheibani — Embedded Systems Engineer & Researcher."
+description: "Engineering portfolio of Hamid Sheibani — Senior Embedded Systems & Hardware Engineer."
 ---
 {% assign profile = site.data.profile %}
 
@@ -11,23 +11,29 @@ description: "Academic and engineering portfolio of Hamid Sheibani — Embedded 
   <h1 id="about-heading" class="page-title">About Me</h1>
 
   <p class="lead-paragraph">
-    I am an <strong>Embedded Systems Engineer &amp; Researcher</strong> specializing in
-    real-time firmware, low-power microcontroller architectures, GNSS/IMU sensor fusion,
-    and custom multi-layer PCB hardware design.
+    I am a <strong>Senior Embedded Systems &amp; Hardware Engineer</strong> with
+    <strong>7+ years of experience</strong> owning connected IoT and industrial products
+    end-to-end—from <strong>up to 6-layer high-density PCB design</strong> in Altium Designer
+    and KiCad through real-time firmware in <strong>Embedded C/C++</strong>,
+    <strong>FreeRTOS</strong>, and <strong>Zephyr RTOS</strong>.
   </p>
 
   <p>
-    Currently, I work on end-to-end embedded product engineering—spanning schematic capture
-    and 4-layer mixed-signal PCB layout in <strong>Altium Designer</strong>, bare-metal and
-    <strong>FreeRTOS</strong> firmware in <strong>C/C++</strong> on <strong>STM32</strong>
-    platforms, and hardware-in-the-loop verification tooling in Python. My work sits at the
-    intersection of deterministic embedded software and reliable real-world hardware.
+    At <strong>Radar (RadarGPS)</strong>, I founded and led a <strong>4-engineer R&amp;D
+    department</strong>, scaled <strong>500+ deployed automotive CAN GPS trackers</strong>
+    with custom STM32F1 FOTA bootloaders, and engineered a slim IoT pet tracker whose battery
+    runtime doubled from <strong>15 days to 30 days</strong> through coordinated power-rail
+    and deep-sleep firmware optimization.
   </p>
 
   <p>
-    My current focus includes resource-constrained state estimation (Error-State Extended
-    Kalman Filtering on ARM Cortex-M), ultra-low-power telemetry architectures, and robust
-    field-updatable embedded communication stacks (CAN-FD, RS-485, cellular IoT).
+    Alongside my full-time leadership role, I have delivered hardware and embedded systems
+    remotely for international engineering teams—including a robotic smart BMS, LTC4020
+    buck-boost charger, power distribution board, and LAN9500AI Ethernet-to-USB PCB for
+    <strong>Mare Custos (France)</strong>, and five compact edge-IoT, BLE 5.0, security,
+    and flight-controller PCBs for <strong>Seeed Studio (China)</strong>. I am open to
+    <strong>international relocation (Europe)</strong> and <strong>remote</strong> senior
+    embedded or hardware roles.
   </p>
 
   {% if profile.interests %}
@@ -42,9 +48,9 @@ description: "Academic and engineering portfolio of Hamid Sheibani — Embedded 
   {% endif %}
 
   <div class="cta-row">
-    <a class="btn btn-primary" href="{{ profile.cv_pdf | default: '/assets/docs/resume.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <a class="btn btn-primary" href="{{ profile.cv_pdf | default: '/assets/docs/resume.pdf' | relative_url }}" download="Hamid_Sheibani_Resume.pdf">
       {% include social-icon.html name="download" %}
-      <span>Download CV (PDF)</span>
+      <span>Download Resume (PDF)</span>
     </a>
     <a class="btn btn-secondary" href="mailto:{{ profile.email | default: site.author.email }}">
       {% include social-icon.html name="email" %}
@@ -68,18 +74,6 @@ description: "Academic and engineering portfolio of Hamid Sheibani — Embedded 
     </li>
     {% endfor %}
   </ol>
-  {% elsif site.posts.size > 0 %}
-  <ol class="news-list">
-    {% for post in site.posts limit:5 %}
-    <li class="news-item">
-      <time class="news-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m" }}</time>
-      <div class="news-body">
-        <a href="{{ post.url | relative_url }}"><strong>{{ post.title }}</strong></a>
-        {% if post.summary %} &mdash; {{ post.summary }}{% endif %}
-      </div>
-    </li>
-    {% endfor %}
-  </ol>
   {% endif %}
 </section>
 
@@ -91,12 +85,12 @@ description: "Academic and engineering portfolio of Hamid Sheibani — Embedded 
 {% if featured_projects.size > 0 %}
 <section class="home-section" aria-labelledby="selected-projects-heading">
   <div class="section-header-row">
-    <h2 id="selected-projects-heading" class="section-title">Selected Projects</h2>
-    <a class="section-more-link" href="{{ '/projects/' | relative_url }}">View all projects &rarr;</a>
+    <h2 id="selected-projects-heading" class="section-title">Featured Hardware &amp; Firmware Projects</h2>
+    <a class="section-more-link" href="{{ '/projects/' | relative_url }}">View all {{ site.projects.size }} projects &rarr;</a>
   </div>
 
   <div class="projects-grid">
-    {% for project in featured_projects limit:2 %}
+    {% for project in featured_projects limit:4 %}
       {% include project-card.html project=project %}
     {% endfor %}
   </div>

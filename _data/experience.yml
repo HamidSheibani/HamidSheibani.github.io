@@ -1,65 +1,111 @@
 # ==============================================================================
-# Professional & Research Experience
+# Professional Experience
 # Used on both the Experience Timeline page (/experience/) and CV page (/cv/).
-# Replace the sample entries below with your verified career history.
 # ==============================================================================
 
 - role: "Senior Embedded Systems Engineer"
-  organization: "RadarGPS"
-  url: "https://github.com/HamidSheibani"
-  location: "Tehran, Iran"
-  period: "2022 – Present"
-  type: "Industry"
+  organization: "Radar (RadarGPS)"
+  url: "https://radargps.org/"
+  location: "Mashhad, Iran"
+  period: "Feb 2023 – Present"
+  type: "Full-Time"
   summary: >-
-    Leading firmware architecture and custom hardware bring-up for real-time
-    GNSS tracking, telemetry, and vehicular navigation systems.
+    Leading embedded firmware architecture, low-power optimization, and custom
+    multi-layer PCB hardware development for automotive telemetry and IoT tracking
+    products deployed in the field.
   highlights:
-    - "Architected deterministic FreeRTOS firmware on STM32H7/F4 MCUs with zero-copy DMA pipelines for multi-sensor acquisition."
-    - "Designed 4-layer mixed-signal PCBs in Altium Designer integrating GNSS receivers, cellular modems, CAN-FD transceivers, and switching power stages."
-    - "Reduced deep-sleep quiescent current by 62% through power-domain gating, clock-tree tuning, and duty-cycled telemetry bursts."
-    - "Built automated Hardware-in-the-Loop (HIL) regression scripts in Python to validate OTA updates and fault-recovery paths."
+    - "Architected and delivered production STM32/FreeRTOS automotive GPS trackers and IoT gateways (500+ units deployed), integrating CAN bus telemetry, power optimization, and a custom STM32F1 FOTA bootloader for remote fleet updates."
+    - "Engineered a slim, compact IoT pet tracker combining high-density PCB design, GNSS/wireless duty cycling, and MCU deep-sleep optimization to double battery runtime from 15 days to 30 days."
+    - "Designed a Nordic nRF52840 BLE smart tag (nRF Connect SDK / Zephyr RTOS) and architected an ESP-IDF ESP32 mesh network for resilient multi-node IoT communication, validated with VNA and EMC/EMI testing."
   technologies:
     - "STM32"
-    - "C / C++"
     - "FreeRTOS"
+    - "Zephyr RTOS"
+    - "CAN Bus"
+    - "nRF52840 / BLE 5.0"
+    - "ESP-IDF / Mesh"
+    - "FOTA Bootloader"
     - "Altium Designer"
-    - "CAN-FD"
-    - "GNSS/IMU"
 
-- role: "Embedded Firmware & Hardware Researcher"
-  organization: "Applied Embedded Systems Research Lab (Sample Entry)"
-  location: "Tehran, Iran"
-  period: "2020 – 2022"
-  type: "Research"
+- role: "Senior Embedded Systems Engineer"
+  organization: "Mare Custos"
+  location: "France (Remote)"
+  period: "Aug 2023 – Oct 2024"
+  type: "Part-Time · Remote"
   summary: >-
-    Developed real-time estimation algorithms and low-power acquisition hardware
-    for autonomous navigation and industrial sensing experiments.
+    Remote hardware and embedded systems engineer delivering power electronics,
+    smart battery management, and high-speed connectivity boards for an autonomous
+    robotic platform.
   highlights:
-    - "Implemented an Error-State Extended Kalman Filter (ES-EKF) in fixed/single-precision C running at 200 Hz on an ARM Cortex-M4F."
-    - "Characterized IMU Allan variance noise parameters and temperature drift across thermal chamber test cycles."
-    - "Collaborated with graduate researchers to author technical documentation, reproducible datasets, and validation benchmarks."
+    - "Developed a smart Battery Management System (BMS) for an autonomous robotic platform, providing cell monitoring, fault protection, and system-level power safety."
+    - "Designed and built a high-efficiency buck-boost battery charger around the LTC4020 IC alongside a custom multi-rail power distribution board (PDB) powering core robotic subsystems."
+    - "Engineered a specialized multi-layer Ethernet-to-USB bridge PCB in Altium Designer utilizing the Microchip LAN9500AI controller IC, validated for signal integrity and EMC/EMI reliability."
   technologies:
-    - "ARM Cortex-M"
-    - "Sensor Fusion"
-    - "MATLAB / Python"
-    - "SPI / I2C / UART"
-    - "Oscilloscope / Logic Analyzer"
+    - "Smart BMS"
+    - "LTC4020"
+    - "Power Distribution Board"
+    - "LAN9500AI"
+    - "Altium Designer"
+    - "EMC/EMI"
+
+- role: "Hardware Design Engineer"
+  organization: "Seeed Studio"
+  url: "https://www.seeedstudio.com/"
+  location: "China (Remote)"
+  period: "Mar 2022 – Feb 2023"
+  type: "Part-Time · Remote"
+  summary: >-
+    Remote hardware design engineer delivering compact, high-density multi-layer
+    IoT, wireless security, flight-control, and analog sensor PCBs from schematic
+    through fabrication and bring-up.
+  highlights:
+    - "Next-Gen IoT Edge Hub (Terminal): Designed a high-density, up to 6-layer dual-MCU edge-computing PCB in Altium Designer combining SAMD51 and ESP32-S3 with camera interface, u-blox SAM-M10Q GNSS, VL53L4 ToF sensor, and custom power management."
+    - "USB/BLE 2FA Hardware Security Dongle: Engineered a compact dual-interface USB and BLE two-factor authentication dongle leveraging Nordic nRF52840 hardware cryptography."
+    - "Ultra-Low-Power BLE 5.0 Key Finder: Designed a miniature Bluetooth 5.0 proximity tracker hardware architecture optimized for coin-cell battery longevity."
+    - "ESP32-C3 Mini Quadcopter & Grove Sensor Modules: Developed a compact XIAO ESP32-C3 flight-controller PCB (6-axis IMU, VL53L4CX ToF, HMC5883L magnetometer, LP5912 LDO) and signal-conditioned Grove analog light/pressure modules (MLX75305, MPXHZ6115A6U)."
+  technologies:
+    - "6-Layer Altium PCB"
+    - "ESP32-S3 / C3"
+    - "SAMD51"
+    - "nRF52840"
+    - "u-blox SAM-M10Q"
+    - "Analog Conditioning"
 
 - role: "Embedded Systems Developer"
-  organization: "Hardware Engineering Group (Sample Entry)"
-  location: "Iran"
-  period: "2018 – 2020"
-  type: "Industry"
+  organization: "Radar (RadarGPS)"
+  url: "https://radargps.org/"
+  location: "Mashhad, Iran"
+  period: "Jul 2020 – Feb 2023"
+  type: "Full-Time"
   summary: >-
-    Designed bare-metal device drivers, communication protocol stacks, and
-    production test jigs for industrial monitoring controllers.
+    Founded and led the company's R&D department, delivering commercial RFID
+    identification hardware, access control systems, and high-power RF circuits.
   highlights:
-    - "Wrote modular hardware abstraction layers (HAL/LL) in ANSI C for STM32 and AVR microcontrollers with strict MISRA-inspired static checks."
-    - "Implemented reliable RS-485/Modbus RTU framing and CRC-protected bootloader utilities for field servicing."
-    - "Supported schematic capture, BOM optimization, and DFM/DFA reviews for small-batch SMT manufacturing runs."
+    - "Established the company's Research & Development (R&D) department from the ground up and led a team of 4 engineers, standardizing Git/CMake firmware workflows, Altium Designer PCB reviews, and oscilloscope/logic analyzer verification."
+    - "Designed an RFID-based animal scanner and an automotive RFID anti-theft and access control unit featuring keypad authentication, RS485, USB, step-down SMPS regulation, DS1307 RTC, and SPI Flash storage."
+    - "Designed and VNA-characterized a two-stage 20W X-Band RF power amplifier (driver transistor + power MOSFET) incorporating active over-current and over-temperature protective shutdown circuitry."
   technologies:
+    - "R&D Team Lead (4 Engineers)"
+    - "RFID"
+    - "20W X-Band RF PA"
+    - "VNA / Oscilloscope"
+    - "RS485 / USB"
+    - "Git / CMake"
+
+- role: "Embedded Systems Developer"
+  organization: "Freelance / Self-Employed"
+  location: "Mashhad, Iran"
+  period: "Feb 2019 – Jul 2020"
+  type: "Freelance"
+  summary: >-
+    Delivered custom microcontroller prototypes, bare-metal firmware, and wireless
+    sensing solutions for industrial and consumer clients.
+  highlights:
+    - "Integrated Bluetooth, GSM (voice speaker/microphone), and 433 MHz RF wireless modules with ultrasonic, IR, and shock sensors across bespoke IoT prototypes."
+    - "Implemented bare-metal C firmware on ATmega32 (AVR) featuring SD card data logging, LCD/7-segment user interfaces, and ENC28J60 Ethernet connectivity."
+  technologies:
+    - "ATmega32 / AVR"
     - "Embedded C"
-    - "Modbus / RS-485"
-    - "Bootloaders"
-    - "PCB Layout"
-    - "Git / CI"
+    - "GSM / Bluetooth / 433 MHz"
+    - "ENC28J60 Ethernet"
+    - "SD / LCD"

@@ -1,30 +1,23 @@
 # ==============================================================================
-# Social & Academic Profile Links — Displayed in the persistent sidebar
-# Supported icon keys: email, github, linkedin, scholar, orcid, twitter, web
-# Comment out or remove any entry you do not want displayed.
+# Social & Professional Links — Displayed in the persistent sidebar
 # ==============================================================================
 
 - name: "Email"
   icon: "email"
-  url: "mailto:your.email@example.com"
-  label: "your.email@example.com"
+  url: "mailto:hamidsheibani.official@gmail.com"
+  label: "hamidsheibani.official@gmail.com"
 
 - name: "GitHub"
   icon: "github"
   url: "https://github.com/HamidSheibani"
-  label: "HamidSheibani"
+  label: "github.com/HamidSheibani"
 
 - name: "LinkedIn"
   icon: "linkedin"
   url: "https://www.linkedin.com/in/hamidsheibani"
   label: "in/hamidsheibani"
 
-- name: "Google Scholar"
+- name: "World Scientific Publication"
   icon: "scholar"
-  url: "https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID"
-  label: "Google Scholar"
-
-- name: "ORCID"
-  icon: "orcid"
-  url: "https://orcid.org/0000-0000-0000-0000"
-  label: "ORCID"
+  url: "https://www.worldscientific.com/doi/abs/10.1142/S0218126621501681"
+  label: "Published Paper (DOI)"

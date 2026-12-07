@@ -1,23 +1,30 @@
 # ==============================================================================
 # News & Recent Updates — Displayed dynamically on the Homepage
-# Keep entries concise and ordered newest-first. Inline Markdown is supported.
+# Ordered newest-first. Inline Markdown is supported.
 # ==============================================================================
 
-- date: "2026-03"
+- date: "2026-12"
   content: >-
-    Launched my new academic and engineering portfolio website hosted on GitHub Pages.
+    Updated my [Engineering Portfolio](projects/) and [CV](cv/) with real fabricated PCB
+    case studies, ATS-optimized resumes (Master, Firmware, and Hardware variants), and
+    latest product milestones.
 
 - date: "2025-11"
   content: >-
-    Released open-source **STM32 DMA Ring Buffer & Sensor Fusion** engineering notes
-    and reference benchmarks in the [Projects](projects/) section.
+    Published engineering notes on [Zero-Copy UART DMA Ring Buffers on STM32](updates/2025/11/stm32-dma-ring-buffers/)
+    and [Custom STM32F1 FOTA Bootloader Design](updates/2025/07/stm32f1-custom-fota-bootloader/).
 
-- date: "2025-06"
+- date: "2025-04"
   content: >-
-    Completed hardware validation and EMC pre-compliance testing for our next-generation
-    4-layer GNSS/cellular telemetry module.
+    Shipped power-optimized **Slim Pet Tracker** firmware & hardware, doubling battery runtime
+    from **15 days to 30 days**, alongside scaling **500+ deployed CAN GPS trackers** at RadarGPS.
 
-- date: "2025-01"
+- date: "2024-10"
   content: >-
-    Published a technical preprint on tightly coupled low-cost GNSS/IMU filtering for
-    resource-constrained ARM Cortex-M microcontrollers.
+    Completed remote Senior Embedded Hardware engagement with **Mare Custos (France)**,
+    delivering a robotic smart BMS, LTC4020 buck-boost charger, PDB, and LAN9500AI Ethernet-to-USB PCB.
+
+- date: "2023-02"
+  content: >-
+    Promoted to **Senior Embedded Systems Engineer** at RadarGPS after establishing and leading a
+    4-engineer R&D team, and concluded remote Hardware Design contract with **Seeed Studio (China)**.

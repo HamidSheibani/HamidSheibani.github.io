@@ -1,25 +1,26 @@
 # ==============================================================================
 # Author Profile — Displayed in the persistent sidebar & homepage hero
-# Edit this file first to personalize your identity, bio, and CV link.
 # ==============================================================================
 
 name: "Hamid Sheibani"
-headline: "Embedded Systems Engineer & Researcher"
-affiliation: "RadarGPS"
-location: "Tehran, Iran"
-email: "your.email@example.com"          # Replace with your real email address
-avatar: "/assets/images/avatar.jpg"      # Replace file with your portrait photo
+headline: "Senior Embedded Systems & Hardware Engineer"
+affiliation: "Radar (RadarGPS)"
+location: "Mashhad, Iran · Open to Relocation & Remote"
+email: "hamidsheibani.official@gmail.com"
+avatar: "/assets/images/avatar.jpg"
 avatar_alt: "Portrait of Hamid Sheibani"
-cv_pdf: "/assets/docs/resume.pdf"        # Replace file with your full PDF CV
+cv_pdf: "/assets/docs/resume.pdf"
+cv_firmware_pdf: "/assets/docs/resume-firmware.pdf"
+cv_hardware_pdf: "/assets/docs/resume-hardware.pdf"
 
-# Concise 1–2 line summary shown directly under your name in the sidebar
+# Concise summary shown directly under your name in the sidebar
 short_bio: >-
-  Embedded systems engineer specializing in STM32 firmware, real-time C/C++,
-  GNSS/IMU navigation, and multi-layer PCB design.
+  7+ years building connected embedded products end-to-end — STM32, nRF52840 &
+  ESP32 firmware (FreeRTOS, Zephyr RTOS) and up to 6-layer Altium & KiCad PCBs.
 
-# Research / technical focus keywords (displayed on homepage & sidebar)
+# Technical focus areas (displayed on homepage)
 interests:
-  - "Embedded Firmware (STM32 / RTOS)"
-  - "GNSS & IMU Sensor Fusion"
-  - "High-Speed & Low-Power PCB Design"
-  - "Real-Time Signal Processing"
+  - "Embedded Firmware (C/C++, FreeRTOS, Zephyr RTOS, FOTA)"
+  - "High-Density Multi-Layer PCB Design (Up to 6-Layer Altium & KiCad)"
+  - "Power Electronics, Robotic BMS, RF & EMC/EMI Validation"
+  - "Low-Power Wireless & Automotive Telemetry (CAN, BLE 5.0, GNSS, ESP-MESH)"

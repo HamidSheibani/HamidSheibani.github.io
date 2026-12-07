@@ -1,20 +1,19 @@
 # ==============================================================================
-# Site Configuration — Academic & Professional Portfolio
+# Site Configuration — Academic & Engineering Portfolio
 # Compatible with both GitHub Actions Jekyll builds and native GitHub Pages.
 # ==============================================================================
 
 # Site Identity & SEO Metadata
 title: "Hamid Sheibani"
-tagline: "Embedded Systems Engineer & Researcher"
+tagline: "Senior Embedded Systems & Hardware Engineer"
 description: >-
-  Academic and engineering portfolio of Hamid Sheibani — Embedded Systems
-  Developer focused on STM32 firmware, GNSS/IMU navigation, real-time C/C++,
-  and custom multi-layer PCB hardware design.
+  Engineering portfolio of Hamid Sheibani — Senior Embedded Systems & Hardware
+  Engineer with 7+ years of experience in STM32, nRF52840, ESP32, FreeRTOS,
+  Zephyr RTOS, up to 6-layer Altium/KiCad PCB design, BMS, CAN, and BLE 5.0.
 lang: "en-US"
 locale: "en_US"
 
 # Deployment URLs
-# Root GitHub Pages user site (https://hamidsheibani.github.io):
 url: "https://hamidsheibani.github.io"
 baseurl: ""
 
@@ -23,12 +22,12 @@ repository: "HamidSheibani/HamidSheibani.github.io"
 # Author Metadata (used by jekyll-seo-tag, OpenGraph, and sidebar fallbacks)
 author:
   name: "Hamid Sheibani"
-  headline: "Embedded Systems Engineer & Researcher"
-  affiliation: "RadarGPS"
-  location: "Iran"
-  email: "your.email@example.com"
+  headline: "Senior Embedded Systems & Hardware Engineer"
+  affiliation: "Radar (RadarGPS)"
+  location: "Mashhad, Iran (Open to Relocation & Remote)"
+  email: "hamidsheibani.official@gmail.com"
   avatar: "/assets/images/avatar.jpg"
-  bio: "Embedded systems developer working on STM32 firmware, real-time C/C++, GNSS/IMU sensor fusion, and Altium PCB design."
+  bio: "Senior Embedded Systems & Hardware Engineer specializing in STM32/nRF52840/ESP32 firmware (FreeRTOS, Zephyr RTOS) and up to 6-layer high-density Altium & KiCad PCB design."
 
 # Social & OpenGraph Metadata (used by jekyll-seo-tag)
 social:
@@ -37,13 +36,12 @@ social:
     - "https://github.com/HamidSheibani"
     - "https://www.linkedin.com/in/hamidsheibani"
 
-# Optional social preview image for OpenGraph / Twitter cards
-# logo: "/assets/images/avatar.jpg"
+logo: "/assets/images/avatar.jpg"
 
 # Feature Flags
-math: true                # Enables KaTeX LaTeX math rendering site-wide (or toggle per page)
-dark_mode: true           # Enables persistent light/dark theme toggle
-show_reading_time: true   # Shows estimated reading time on posts & case studies
+math: true
+dark_mode: true
+show_reading_time: true
 
 # Build & Markdown Settings
 markdown: kramdown
@@ -84,7 +82,7 @@ collections:
     output: true
     permalink: /projects/:name/
 
-# Permalink style for optional _posts/ updates
+# Permalink style for _posts/ engineering notes
 permalink: /updates/:year/:month/:title/
 
 # Front Matter Defaults

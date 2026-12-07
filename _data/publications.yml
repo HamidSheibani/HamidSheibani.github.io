@@ -1,77 +1,34 @@
 # ==============================================================================
-# Publications, Preprints & Technical Reports
+# Peer-Reviewed Publications
 # Displayed on /publications/ (with expandable abstract & copyable BibTeX)
-# and summarized on /cv/. Replace these template entries with your own papers.
+# and summarized on /cv/.
 # ==============================================================================
 
-- id: "sheibani2025gnss"
-  year: 2025
-  type: "Preprint"
-  title: "Resource-Efficient Error-State Kalman Filtering for Tightly Coupled GNSS/IMU Navigation on Cortex-M Microcontrollers"
-  authors: "<strong>Hamid Sheibani</strong>, Co-Author A, Co-Author B"
-  venue: "arXiv Preprint / Technical Report (Template Entry)"
+- id: "sheibani2021qca"
+  year: 2021
+  type: "Journal Article"
+  title: "Single-Electron Fault Tolerance in Quantum Cellular Automata Majority Gate"
+  authors: "<strong>Hamid Sheibani</strong> et al."
+  venue: "Journal of Circuits, Systems and Computers (World Scientific), Vol. 30, No. 09, 2150168"
   selected: true
   abstract: >-
-    We present a memory-bounded implementation of an Error-State Extended Kalman Filter
-    (ES-EKF) tailored for single-precision ARM Cortex-M microcontrollers. By exploiting
-    block sparsity in the state transition Jacobian and zero-copy DMA sensor ingestion,
-    the filter sustains 200 Hz state propagation with under 18% CPU utilization while
-    maintaining sub-meter trajectory consistency during short GNSS outages.
+    Quantum-dot Cellular Automata (QCA) is a nanoscopic computing paradigm that enables
+    ultra-dense arithmetic and logic operations beyond conventional CMOS scaling limits.
+    This paper analyzes single-electron defect mechanisms in QCA majority gates—the
+    fundamental logic building block of QCA circuits—and presents fault-tolerant gate
+    architectures evaluated through MATLAB physical modeling to preserve logical correctness
+    under missing-cell, extra-cell, and single-electron displacement faults.
   links:
-    pdf: "#"
-    code: "https://github.com/HamidSheibani"
-    doi: ""
+    doi: "https://www.worldscientific.com/doi/abs/10.1142/S0218126621501681"
   bibtex: |
-    @misc{sheibani2025gnss,
-      author = {Sheibani, Hamid and Co-Author, A. and Co-Author, B.},
-      title  = {Resource-Efficient Error-State Kalman Filtering for Tightly Coupled GNSS/IMU Navigation on Cortex-M Microcontrollers},
-      year   = {2025},
-      note   = {Preprint / Template Entry}
-    }
-
-- id: "sheibani2024power"
-  year: 2024
-  type: "Conference"
-  title: "Duty-Cycled Power Domain Management for Cellular-Connected GNSS Telemetry Nodes"
-  authors: "<strong>Hamid Sheibani</strong>, Collaborator C"
-  venue: "International Symposium on Embedded & IoT Systems (Template Entry)"
-  selected: true
-  abstract: >-
-    Battery-powered vehicular and asset telemetry nodes must balance cold-start GNSS
-    acquisition latency against multi-month standby requirements. This paper evaluates
-    hardware load-switch partitioning, ephemeris caching, and adaptive LTE-M sleep
-    scheduling on a custom 4-layer STM32-based platform, achieving a 62% reduction in
-    average standby power consumption.
-  links:
-    pdf: "#"
-    code: "https://github.com/HamidSheibani"
-    doi: ""
-  bibtex: |
-    @inproceedings{sheibani2024power,
-      author    = {Sheibani, Hamid and Collaborator, C.},
-      title     = {Duty-Cycled Power Domain Management for Cellular-Connected GNSS Telemetry Nodes},
-      booktitle = {International Symposium on Embedded and IoT Systems},
-      year      = {2024}
-    }
-
-- id: "sheibani2023hil"
-  year: 2023
-  type: "Technical Report"
-  title: "Deterministic Fault Injection over CAN-FD for Automated Embedded Firmware Verification"
-  authors: "Collaborator D, <strong>Hamid Sheibani</strong>"
-  venue: "Engineering Technical Notes (Template Entry)"
-  selected: false
-  abstract: >-
-    We describe a lightweight Hardware-in-the-Loop (HIL) test harness combining an
-    STM32-based CAN-FD bridge with declarative Python test suites to inject bus-off
-    events, frame timing jitter, and power brownouts during continuous integration.
-  links:
-    pdf: "#"
-    code: "https://github.com/HamidSheibani"
-    doi: ""
-  bibtex: |
-    @techreport{sheibani2023hil,
-      author = {Collaborator, D. and Sheibani, Hamid},
-      title  = {Deterministic Fault Injection over CAN-FD for Automated Embedded Firmware Verification},
-      year   = {2023}
+    @article{sheibani2021qca,
+      author  = {Sheibani, Hamid},
+      title   = {Single-Electron Fault Tolerance in Quantum Cellular Automata Majority Gate},
+      journal = {Journal of Circuits, Systems and Computers},
+      volume  = {30},
+      number  = {09},
+      pages   = {2150168},
+      year    = {2021},
+      publisher = {World Scientific},
+      doi     = {10.1142/S0218126621501681}
     }
