@@ -9,7 +9,7 @@ tagline: "Senior Embedded Systems & Hardware Engineer"
 description: >-
   Engineering portfolio of Hamid Sheibani — Senior Embedded Systems & Hardware
   Engineer with 7+ years of experience in STM32, nRF52840, ESP32, FreeRTOS,
-  Zephyr RTOS, up to 6-layer Altium/KiCad PCB design, BMS, CAN, and BLE 5.0.
+  Zephyr RTOS, high-density multi-layer Altium/KiCad PCB design, BMS, CAN, and BLE 5.0.
 lang: "en-US"
 locale: "en_US"
 
@@ -27,7 +27,7 @@ author:
   location: "Mashhad, Iran · Remote Worldwide"
   email: "hamidsheibani.official@gmail.com"
   avatar: "/assets/images/avatar.jpg"
-  bio: "Senior Embedded Systems & Hardware Engineer specializing in STM32/nRF52840/ESP32 firmware (FreeRTOS, Zephyr RTOS) and up to 6-layer high-density Altium & KiCad PCB design."
+  bio: "Senior Embedded Systems & Hardware Engineer specializing in STM32/nRF52840/ESP32 firmware (FreeRTOS, Zephyr RTOS) and high-density multi-layer Altium & KiCad PCB design."
 
 # Social & OpenGraph Metadata (used by jekyll-seo-tag)
 social:

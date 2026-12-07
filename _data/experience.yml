@@ -64,12 +64,12 @@
     IoT, wireless security, flight-control, and analog sensor PCBs from schematic
     through fabrication and bring-up.
   highlights:
-    - "Next-Gen IoT Edge Hub (Terminal): Designed a high-density, up to 6-layer dual-MCU edge-computing PCB in Altium Designer combining SAMD51 and ESP32-S3 with camera interface, u-blox SAM-M10Q GNSS, VL53L4 ToF sensor, and custom power management."
+    - "Next-Gen IoT Edge Hub (Terminal): Designed a high-density multi-layer dual-MCU edge-computing PCB in Altium Designer combining SAMD51 and ESP32-S3 with camera interface, u-blox SAM-M10Q GNSS, VL53L4 ToF sensor, and custom power management."
     - "USB/BLE 2FA Hardware Security Dongle: Engineered a compact dual-interface USB and BLE two-factor authentication dongle leveraging Nordic nRF52840 hardware cryptography."
     - "Ultra-Low-Power BLE 5.0 Key Finder: Designed a miniature Bluetooth 5.0 proximity tracker hardware architecture optimized for coin-cell battery longevity."
     - "ESP32-C3 Mini Quadcopter & Grove Sensor Modules: Developed a compact XIAO ESP32-C3 flight-controller PCB (6-axis IMU, VL53L4CX ToF, HMC5883L magnetometer, LP5912 LDO) and signal-conditioned Grove analog light/pressure modules (MLX75305, MPXHZ6115A6U)."
   technologies:
-    - "6-Layer Altium PCB"
+    - "Multi-Layer Altium PCB"
     - "ESP32-S3 / C3"
     - "SAMD51"
     - "nRF52840"

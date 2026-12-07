@@ -1,14 +1,14 @@
 ---
-title: "Next-Gen IoT Edge Hub — Up to 6-Layer Dual-MCU Terminal PCB"
+title: "Next-Gen IoT Edge Hub — High-Density Multi-Layer Dual-MCU Terminal PCB"
 date: 2023-02-10
 category: "High-Density PCB & Hardware Design"
 role: "Hardware Design Engineer (Remote) · Seeed Studio"
 featured: true
 summary: >-
-  High-density multi-layer (up to 6-layer) dual-MCU edge-computing PCB in Altium Designer
+  High-density multi-layer dual-MCU edge-computing PCB in Altium Designer
   combining Microchip SAMD51, XIAO ESP32-S3 with camera interface, u-blox SAM-M10Q GNSS, and VL53L4 ToF.
 tags:
-  - "6-Layer Altium PCB"
+  - "Multi-Layer Altium PCB"
   - "ESP32-S3"
   - "SAMD51"
   - "u-blox SAM-M10Q"
@@ -32,8 +32,8 @@ and high-accuracy multi-constellation GNSS inside a tightly constrained multi-la
 - **Precision Positioning & Ranging:** Integrated a **u-blox SAM-M10Q** GNSS antenna module
   with isolated RF keep-out zones alongside a **VL53L4** laser Time-of-Flight (ToF) distance
   sensor.
-- **High-Density Multi-Layer Layout:** Routed in **Altium Designer** (up to **6-layer** stackup)
-  with clean ground reference planes, controlled impedance routing for USB-C and high-speed
+- **High-Density Multi-Layer Layout:** Routed in **Altium Designer** using a high-density
+  **multi-layer** stackup with clean ground reference planes, controlled impedance routing for USB-C and high-speed
   buses, custom multi-rail power management, expansion GPIO header, and dual Grove ports.
 
 ## Key Subsystems

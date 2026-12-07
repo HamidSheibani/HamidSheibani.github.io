@@ -14,11 +14,11 @@ cv_pdf: "/assets/docs/resume.pdf"
 # Concise summary shown directly under your name in the sidebar
 short_bio: >-
   7+ years building connected embedded products end-to-end — STM32, nRF52840 &
-  ESP32 firmware (FreeRTOS, Zephyr RTOS) and up to 6-layer Altium & KiCad PCBs.
+  ESP32 firmware (FreeRTOS, Zephyr RTOS) and high-density multi-layer Altium & KiCad PCBs.
 
 # Technical focus areas (displayed on homepage)
 interests:
   - "Embedded Firmware (C/C++, FreeRTOS, Zephyr RTOS, FOTA)"
-  - "High-Density Multi-Layer PCB Design (Up to 6-Layer Altium & KiCad)"
+  - "High-Density Multi-Layer PCB Design (Altium Designer & KiCad)"
   - "Power Electronics, Robotic BMS, RF & EMC/EMI Validation"
   - "Low-Power Wireless & Automotive Telemetry (CAN, BLE 5.0, GNSS, ESP-MESH)"

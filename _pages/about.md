@@ -13,7 +13,7 @@ description: "Personal engineering portfolio of Hamid Sheibani — Senior Embedd
   <p class="lead-paragraph">
     I am a <strong>Senior Embedded Systems &amp; Hardware Engineer</strong> with
     <strong>7+ years of experience</strong> delivering connected IoT and industrial products
-    end-to-end—from <strong>up to 6-layer high-density PCB design</strong> in Altium Designer
+    end-to-end—from <strong>high-density multi-layer PCB design</strong> in Altium Designer
     and KiCad through real-time firmware in <strong>Embedded C/C++</strong>,
     <strong>FreeRTOS</strong>, and <strong>Zephyr RTOS</strong>.
   </p>
