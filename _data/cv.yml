@@ -8,7 +8,7 @@ education:
   - degree: "M.Sc. in Electrical and Electronics Engineering"
     institution: "Shahrood University of Technology"
     location: "Shahrood, Iran"
-    period: "Jan 2016 – Mar 2019"
+    period: "Jul 2016 – Mar 2019"
     details:
       - "Thesis: Single-Electron Fault Tolerance in Quantum Cellular Automata (MATLAB)."
       - "Published peer-reviewed findings in the Journal of Circuits, Systems and Computers (World Scientific, 2021)."
@@ -16,7 +16,7 @@ education:
   - degree: "B.Sc. in Electrical and Electronics Engineering"
     institution: "Montazeri Technical College of Mashhad"
     location: "Mashhad, Iran"
-    period: "Feb 2010 – Jun 2016"
+    period: "Feb 2010 – Jan 2016"
     details:
       - "Thesis: Ethernet Communication in Microcontroller Systems."
 
